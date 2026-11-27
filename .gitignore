@@ -1,0 +1,26 @@
+
+# Environment and secret keys
+.env
+.env.*
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database and chat history
+*.db
+
+# FAISS generated vector database
+faiss_index/
+
+# Temporary files
+*.tmp
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+sample.pdf
